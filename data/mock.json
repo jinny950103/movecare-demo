@@ -32,7 +32,8 @@
         "sit_to_stand_30s": 9,
         "step_2min": 62,
         "bmi": 24.8,
-        "muscle_kg": 31.5
+        "muscle_kg": 31.5,
+        "vo2max": 17.5
       },
       "posttest": {
         "date": "2026-11-20",
@@ -40,7 +41,8 @@
         "sit_to_stand_30s": 11,
         "step_2min": 71,
         "bmi": 24.5,
-        "muscle_kg": 32.1
+        "muscle_kg": 32.1,
+        "vo2max": 18.6
       },
       "featured": true
     },
@@ -74,7 +76,8 @@
         "sit_to_stand_30s": 7,
         "step_2min": 48,
         "bmi": 23.1,
-        "muscle_kg": 38.2
+        "muscle_kg": 38.2,
+        "vo2max": 15.2
       },
       "posttest": {
         "date": "2026-11-21",
@@ -82,7 +85,8 @@
         "sit_to_stand_30s": 8,
         "step_2min": 52,
         "bmi": 23,
-        "muscle_kg": 38.4
+        "muscle_kg": 38.4,
+        "vo2max": 15.8
       }
     },
     {
@@ -115,7 +119,8 @@
         "sit_to_stand_30s": 11,
         "step_2min": 70,
         "bmi": 26.3,
-        "muscle_kg": 30.2
+        "muscle_kg": 30.2,
+        "vo2max": 18.4
       },
       "posttest": null
     },
@@ -149,7 +154,8 @@
         "sit_to_stand_30s": 6,
         "step_2min": 40,
         "bmi": 21.2,
-        "muscle_kg": 36
+        "muscle_kg": 36,
+        "vo2max": 14.1
       },
       "posttest": null
     },
@@ -183,7 +189,8 @@
         "sit_to_stand_30s": 13,
         "step_2min": 80,
         "bmi": 22,
-        "muscle_kg": 29.8
+        "muscle_kg": 29.8,
+        "vo2max": 21
       },
       "posttest": {
         "date": "2026-11-19",
@@ -191,7 +198,8 @@
         "sit_to_stand_30s": 14,
         "step_2min": 86,
         "bmi": 21.8,
-        "muscle_kg": 30.3
+        "muscle_kg": 30.3,
+        "vo2max": 22.1
       }
     }
   ],
@@ -613,7 +621,7 @@
       "avg_power_w": 28,
       "work_kj": 10.1,
       "avg_hr": 116,
-      "max_hr": 128,
+      "max_hr": 126,
       "hr_missing_pct": 45,
       "sbp_pre": 135,
       "dbp_pre": 80,
